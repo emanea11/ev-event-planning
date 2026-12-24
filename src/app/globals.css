@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-champagne: #f5e6d3;
+  --color-champagne-dark: #e8d5bc;
+  --color-gold: #c9a962;
+  --color-gold-light: #d4bc7a;
+  --color-gold-dark: #a88b4a;
+  --color-cream: #faf8f5;
+  --color-charcoal: #2c2c2c;
+  --color-charcoal-light: #4a4a4a;
+  --font-display: var(--font-playfair);
+  --font-body: var(--font-inter);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-cream);
+  color: var(--color-charcoal);
+  font-family: var(--font-body), system-ui, sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-display), Georgia, serif;
+}
+
+::selection {
+  background-color: var(--color-gold);
+  color: white;
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #c9a962 0%, #d4bc7a 50%, #a88b4a 100%);
+}
+
+.gold-text {
+  background: linear-gradient(135deg, #c9a962, #a88b4a);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.section-padding {
+  @apply px-4 py-16 md:px-8 md:py-24 lg:px-16;
+}
+
+.container-custom {
+  @apply mx-auto max-w-7xl;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center rounded-none border border-gold bg-gold px-8 py-3 text-sm font-medium tracking-wider text-white uppercase transition-all duration-300 hover:bg-gold-dark hover:shadow-lg;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center rounded-none border border-charcoal bg-transparent px-8 py-3 text-sm font-medium tracking-wider text-charcoal uppercase transition-all duration-300 hover:border-gold hover:text-gold;
+}
+
+.btn-outline-gold {
+  @apply inline-flex items-center justify-center rounded-none border border-gold bg-transparent px-6 py-2.5 text-sm font-medium tracking-wider text-gold uppercase transition-all duration-300 hover:bg-gold hover:text-white;
+}
+
+.input-field {
+  @apply w-full border border-champagne-dark bg-white px-4 py-3 text-charcoal transition-colors duration-200 outline-none focus:border-gold;
+}
+
+.card-hover {
+  @apply transition-all duration-500 hover:-translate-y-1 hover:shadow-xl;
+}
+
+.fade-in {
+  animation: fadeIn 0.6s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.shimmer {
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(201, 169, 98, 0.1) 50%,
+    transparent 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 3s infinite;
+}
