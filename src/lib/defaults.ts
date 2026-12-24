@@ -8,7 +8,7 @@ export const DEFAULT_SITE_CONTENT: Record<string, string> = {
   hero_cta_primary: "Rezerviši konsultaciju",
   hero_cta_secondary: "Pogledaj pakete",
   hero_image:
-    "https://images.unsplash.com/photo-1519167758481-83f29da8c2f3?w=1920&q=80",
+    "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=1920&q=80",
   about_intro:
     "EV Event Planning je nastao 2026. godine sa idejom da svaki događaj bude pažljivo osmišljen, estetski usklađen i organizovan bez stresa za klijenta.",
   about_mission:
@@ -192,7 +192,7 @@ export const DEFAULT_BLOG: BlogPost[] = [
     content:
       "Planiranje rođendana zahteva pažnju, kreativnost i dobru organizaciju.",
     cover_image_url:
-      "https://images.unsplash.com/photo-1464349153735-7db50ed83c7b?w=800&q=80",
+      "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=800&q=80",
     gallery_images: [],
     status: "published",
     published_at: new Date().toISOString(),

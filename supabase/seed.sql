@@ -7,7 +7,7 @@ INSERT INTO site_content (key, value) VALUES
   ('hero_description', 'Od rođendana i venčanja do korporativnih događaja i privatnih proslava EV Event Planning kreira elegantne, organizovane i nezaboravne evente po meri klijenta.'),
   ('hero_cta_primary', 'Rezerviši konsultaciju'),
   ('hero_cta_secondary', 'Pogledaj pakete'),
-  ('hero_image', 'https://images.unsplash.com/photo-1519167758481-83f29da8c2f3?w=1920&q=80'),
+  ('hero_image', 'https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=1920&q=80'),
   ('about_intro', 'EV Event Planning je nastao 2026. godine sa idejom da svaki događaj bude pažljivo osmišljen, estetski usklađen i organizovan bez stresa za klijenta. Naš cilj je da od prve ideje do poslednjeg detalja kreiramo događaj koji ima atmosferu, stil i emociju.'),
   ('about_mission', 'Naša misija je da svaki klijent doživi organizaciju događaja bez stresa, uz punu podršku i kreativnost našeg tima.'),
   ('about_style', 'Naš stil organizacije kombinuje eleganciju, pažnju prema detaljima i personalizovan pristup svakom događaju.'),
@@ -38,7 +38,7 @@ ON CONFLICT (slug) DO NOTHING;
 
 -- Blog posts
 INSERT INTO blog_posts (title, slug, excerpt, content, cover_image_url, status, published_at) VALUES
-  ('Kako izgleda planiranje savršenog rođendana', 'kako-izgleda-planiranje-savrsenog-rodjendana', 'Saznajte korake do nezaboravne rođendanske proslave.', 'Planiranje rođendana zahteva pažnju, kreativnost i dobru organizaciju. U ovom članku delimo naše iskustvo i savete za savršenu proslavu.', 'https://images.unsplash.com/photo-1464349153735-7db50ed83c7b?w=800&q=80', 'published', NOW()),
+  ('Kako izgleda planiranje savršenog rođendana', 'kako-izgleda-planiranje-savrsenog-rodjendana', 'Saznajte korake do nezaboravne rođendanske proslave.', 'Planiranje rođendana zahteva pažnju, kreativnost i dobru organizaciju. U ovom članku delimo naše iskustvo i savete za savršenu proslavu.', 'https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=800&q=80', 'published', NOW()),
   ('Šta sve treba pripremiti pre venčanja', 'sta-sve-treba-pripremiti-pre-vencanja', 'Kompletan vodič za pripremu venčanja bez stresa.', 'Venčanje je veliki događaj koji zahteva detaljno planiranje. Evo šta sve treba pripremiti unapred da biste uživali u svom posebnom danu.', 'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=800&q=80', 'published', NOW()),
   ('Ideje za elegantne privatne proslave', 'ideje-za-elegantne-privatne-proslave', 'Inspiracija za intimne i luksuzne proslave.', 'Privatne proslave mogu biti jednako spektakularne kao veliki događaji. Podelimo naše omiljene ideje za elegantne intimne proslave.', 'https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80', 'published', NOW()),
   ('Kako organizovati korporativni događaj bez stresa', 'kako-organizovati-korporativni-dogadjaj-bez-stresa', 'Profesionalni saveti za uspešan poslovni događaj.', 'Korporativni događaji zahtevaju profesionalan pristup i preciznu organizaciju. Saznajte kako da organizujete događaj koji ostavlja utisak.', 'https://images.unsplash.com/photo-1505373877841-8d25f7d46678?w=800&q=80', 'published', NOW())
@@ -50,5 +50,5 @@ INSERT INTO gallery (title, image_url, category, sort_order) VALUES
   ('Elegantno venčanje', 'https://images.unsplash.com/photo-1519741497674-611481863552?w=600&q=80', 'vencanja', 2),
   ('Korporativni event', 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600&q=80', 'korporativni', 3),
   ('Privatna proslava', 'https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=600&q=80', 'privatne', 4),
-  ('Rođendanska dekoracija', 'https://images.unsplash.com/photo-1464349153735-7db50ed83c7b?w=600&q=80', 'rodjendani', 5),
+  ('Rođendanska dekoracija', 'https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=600&q=80', 'rodjendani', 5),
   ('Venčanski sto', 'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=600&q=80', 'vencanja', 6);

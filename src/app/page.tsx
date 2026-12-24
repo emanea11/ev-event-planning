@@ -38,7 +38,7 @@ export default async function HomePage() {
         ctaSecondary={content.hero_cta_secondary ?? "Pogledaj pakete"}
         imageUrl={
           content.hero_image ??
-          "https://images.unsplash.com/photo-1519167758481-83f29da8c2f3?w=1920&q=80"
+          "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=1920&q=80"
         }
       />
 
